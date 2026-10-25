@@ -18,8 +18,9 @@ Dokumen menjelaskan format dan perilaku berdasarkan analisis; kutipan dari game 
 | `Sources/CintaiAkuReaderPlayer` | mesin pemutar: renderer 800×600 (CoreGraphics), UI sistem (Config, Save/Load, galeri), audio, dekoder Ogg Vorbis murni Swift, masukan sentuh/keyboard/gamepad |
 | `Sources/cintaiakureader-player`, `Sources/cintaiakureader-player-s`, `Sources/cintaiakureader-cli` | aplikasi macOS dan alat baris perintah (daftar entri, disassembler, audit korpus) |
 | `ios/` | cangkang aplikasi iPad (XcodeGen) |
-| `docs/` | catatan format, hasil analisis, status fitur, dan label keyakinan |
-| `scripts/` | pembuat `.app`, pembangun iPad, penyalin game ke iPad |
+| `docs/` | catatan format, hasil analisis, status fitur, dan label keyakinan; mulai dari [`docs/pemetaan-dan-tabel.md`](docs/pemetaan-dan-tabel.md) (pemetaan id → berkas, tabel, Config S ↔ game pertama, data di `docs/data/`) dan [`docs/panduan-melanjutkan.md`](docs/panduan-melanjutkan.md) (cara melanjutkan edisi S atau memperbaiki bug game pertama) |
+| `scripts/` | pembuat `.app`, pembangun iPad, penyalin game ke iPad, pembuat grafik coverage |
+| `tools/` | alat analisis: pembaca/pembuat simpanan asli S, pencocok suara rekaman, registrasi bingkai, pemeriksa hak cipta |
 
 ## Memulai
 ```bash
