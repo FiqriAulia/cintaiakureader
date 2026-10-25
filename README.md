@@ -57,5 +57,23 @@ Daftar fungsi yang belum diterjemahkan dan cara membuat ulang grafik: [`docs/cov
 Gunakan hanya dengan salinan game milik sendiri dan hanya untuk keperluan pribadi/pembelajaran. Periksa syarat lisensi (EULA) game Anda dan hukum setempat tentang *reverse engineering*.
 Laporan masalah hak cipta atau permintaan penghapusan: buka *issue* atau hubungi pemilik repo.
 
+## Kredit dan proyek terkait
+Repo ini tidak menyertakan kode pihak ketiga; yang berikut dipakai sebagai alat atau acuan, dan hak ciptanya milik masing-masing.
+
+**Alat dan acuan yang dipakai**
+- [Ghidra](https://ghidra-sre.org/) (NSA, Apache-2.0): analisis statis exe game untuk memahami perilaku mesin asli.
+- [Spesifikasi Vorbis I](https://xiph.org/vorbis/doc/Vorbis_I_spec.html) dan [libvorbis](https://github.com/xiph/vorbis) (Xiph.Org): acuan untuk dekoder Ogg Vorbis murni Swift; keluarannya dibandingkan dengan dekoder sistem dan nilai tabel libvorbis di tes.
+- Framework Apple (CoreGraphics, ImageIO, AVFoundation, SwiftUI) dan bahasa [Swift](https://www.swift.org/).
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen) untuk proyek iPad.
+- Alat analisis di `tools/` (hanya dijalankan terpisah, tidak ikut dalam aplikasi): [FFmpeg](https://ffmpeg.org/), [NumPy](https://numpy.org/), [OpenCV](https://opencv.org/), [Pillow](https://python-pillow.org/).
+- Bantuan AI (agen LLM) untuk penulisan kode dan analisis, diverifikasi dengan tes dan perbandingan ke game asli.
+
+**Pemilik hak game**
+Game, nama, dan mereknya milik pemegang haknya (pengembang Minato Soft; rilis bahasa Inggris oleh [JAST USA](https://jaststore.com/games/jast023/majikoi-love-me-seriously)). Mohon beli game aslinya.
+
+**Proyek terkait (bukan sumber kode repo ini)**
+- [uyjulian/zbspac](https://github.com/uyjulian/zbspac): utilitas arsip dan skrip untuk game NeXAS (varian PAC yang berbeda; repo sudah diarsipkan).
+- [morkt/GARbro](https://github.com/morkt/GARbro): penampil/ekstraktor aset VN yang dapat membuka arsip NeXAS PAC.
+
 ## Lisensi
 MIT, lihat `LICENSE`.

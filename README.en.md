@@ -61,5 +61,23 @@ For the first game, 61 functions are verified, 81 are approximations and 16 are 
 Use only with your own copy of the game and only for personal or educational purposes. Check your game's license terms (EULA) and your local law on reverse engineering.
 For copyright concerns or takedown requests, open an issue or contact the repository owner.
 
+## Credits and related projects
+This repository contains no third-party code; the items below were used as tools or references, and their copyrights belong to their respective owners.
+
+**Tools and references used**
+- [Ghidra](https://ghidra-sre.org/) (NSA, Apache-2.0): static analysis of the game executable to understand the original engine's behaviour.
+- The [Vorbis I specification](https://xiph.org/vorbis/doc/Vorbis_I_spec.html) and [libvorbis](https://github.com/xiph/vorbis) (Xiph.Org): references for the pure-Swift Ogg Vorbis decoder; its output is compared in tests against the system decoder and libvorbis table values.
+- Apple frameworks (CoreGraphics, ImageIO, AVFoundation, SwiftUI) and the [Swift](https://www.swift.org/) language.
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen) for the iPad project.
+- Analysis helpers in `tools/` (run separately, not part of the apps): [FFmpeg](https://ffmpeg.org/), [NumPy](https://numpy.org/), [OpenCV](https://opencv.org/), [Pillow](https://python-pillow.org/).
+- AI assistance (LLM agents) for writing code and analysis, verified with tests and comparison against the original game.
+
+**Game rights holders**
+The game, its names and brands belong to their rights holders (developer Minato Soft; English release by [JAST USA](https://jaststore.com/games/jast023/majikoi-love-me-seriously)). Please buy the original game.
+
+**Related projects (not sources of this repository's code)**
+- [uyjulian/zbspac](https://github.com/uyjulian/zbspac): archive and script utility for NeXAS games (a different PAC variant; the repo is archived).
+- [morkt/GARbro](https://github.com/morkt/GARbro): VN asset viewer/extractor that can open NeXAS PAC archives.
+
 ## License
 MIT, see `LICENSE`.
