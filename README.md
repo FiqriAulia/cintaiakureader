@@ -9,6 +9,27 @@ Proyek ini dibuat sebagai studi *reverse engineering* dibantu AI (agen LLM) dan 
 >
 > **DUKUNG DAN BELI GAME ASLINYA** melalui [JAST USA](https://jaststore.com/games/jast023/majikoi-love-me-seriously).
 
+## English summary
+
+An **unofficial, AI-assisted reverse-engineering study**: a from-scratch Swift reimplementation of the **NeXAS** visual-novel engine (`.pac` archives) for **macOS 13+ and iPadOS 16+**, so games that were Windows-only can run on a Mac or iPad from one codebase.
+It contains an archive reader, a script virtual machine, an 800×600 renderer (CoreGraphics), the system UI (config, save/load, gallery, backlog), audio (including a pure-Swift Ogg Vorbis decoder) and a macOS app plus an iPad app shell (XcodeGen).
+It was developed against two games of the same series: the first is playable from start to finish; the "S" edition is only partially supported (see the coverage chart below).
+
+**This repository contains the engine only.** No game assets, text, saves or screenshots are included, and you need your own legitimate copy of the game. **Support the creators and buy the original game before even trying to do this:** [JAST USA](https://jaststore.com/games/jast023/majikoi-love-me-seriously).
+
+```bash
+export CINTAIAKUREADER_GAME_DIR="/path/to/your/game"      # folder containing Script.pac, System.pac, ...
+swift build
+swift test                                                # tests that need the game are skipped automatically without it
+./scripts/make-app.sh                                     # macOS app (no game assets are bundled)
+```
+
+- **Documentation is written in Indonesian** (the code comments too). Good starting points: [`docs/pemetaan-dan-tabel.md`](docs/pemetaan-dan-tabel.md) (how script ids map to files and tables), [`docs/panduan-melanjutkan.md`](docs/panduan-melanjutkan.md) (contributor guide: setup, code map, open work on the "S" edition, analysis recipes), [`docs/save-format-s.md`](docs/save-format-s.md) (original save format), [`docs/asset-formats.md`](docs/asset-formats.md) and [`docs/script-format.md`](docs/script-format.md).
+- Findings are labelled **V** (verified), **K** (strong guess), **D** (guess), **?** (unknown). Do not treat guesses as facts.
+- Script-function coverage: the first game handles all 158 functions its scripts call (61 verified, 81 approximated, 16 intentionally no-op); the "S" edition handles 101 of 169 (59.8% of functions, 92.4% weighted by call count). Details in [`docs/coverage.md`](docs/coverage.md).
+- `tools/` has Python helpers: read/write original "S" save files, match recorded audio against archive audio, measure rotation between two frames, and a copyright scanner that checks the repo for game text before you commit.
+- License: MIT. No warranty; written with AI assistance. Check your game's EULA and your local law on reverse engineering. Copyright concerns or takedown requests: open an issue or contact the repo owner.
+
 ## Yang TIDAK ada di repo ini
 **Hanya engine.** Tidak ada aset game: tidak ada gambar, suara, video, font, teks cerita, arsip `.pac`, simpanan, maupun exe, dan tidak ada tangkapan layar game. Anda harus memiliki salinan game yang sah.
 Dokumen menjelaskan format dan perilaku berdasarkan analisis; kutipan dari game sengaja tidak disertakan.
