@@ -6,6 +6,8 @@ Proyek ini dibuat sebagai studi *reverse engineering* dibantu AI (agen LLM) dan 
 
 > **Bukan produk resmi.** Tidak berafiliasi dengan, didukung, atau disetujui oleh pembuat maupun penerbit game apa pun. Nama game/merek adalah milik pemegang haknya
 > dan disebut hanya untuk menunjukkan kompatibilitas. Aplikasi contoh memakai nama "Cintai Aku dengan Serius" (terjemahan harfiah judul bahasa Inggrisnya) hanya sebagai nama kerja.
+>
+> **DUKUNG DAN BELI GAME ASLINYA** melalui [JAST USA](https://jaststore.com/games/jast023/majikoi-love-me-seriously).
 
 ## Yang TIDAK ada di repo ini
 **Hanya engine.** Tidak ada aset game: tidak ada gambar, suara, video, font, teks cerita, arsip `.pac`, simpanan, maupun exe, dan tidak ada tangkapan layar game. Anda harus memiliki salinan game yang sah.
