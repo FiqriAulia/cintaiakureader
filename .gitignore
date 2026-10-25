@@ -1,0 +1,43 @@
+# build
+.build/
+build/
+ios/build/
+DerivedData/
+.swiftpm/
+*.xcodeproj
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+__pycache__/
+*.pyc
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+# aset game, simpanan, dan hasil ekstraksi TIDAK BOLEH masuk repo (hanya engine)
+*.pac
+*.exe
+*.dat
+*.nmv
+*.mpg
+*.mp4
+*.mov
+*.ogg
+*.wav
+*.spm
+*.bmp
+*.ttf
+*.otf
+Movie/
+Save/
+Voice/
+exp-saves/
+docs/screens/
+*.png
+!docs/coverage.png
+ios/*/Assets.xcassets/AppIcon.appiconset/icon1024.png
+# data pribadi / sementara
+*.p12
+*.mobileprovision
+*.env
+tools-launcher/
+tools-save/

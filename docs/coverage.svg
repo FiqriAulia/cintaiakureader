@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Coverage terjemahan fungsi skrip">
+<style>.t{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2933}.h{font:600 15px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2933}.ti{font:700 18px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2933}</style>
+<rect width="800" height="320" rx="10" fill="#ffffff" stroke="#d5dbe3"/>
+<text x="20" y="32" class="ti">Coverage terjemahan fungsi skrip → Swift</text>
+<text x="20" y="64" class="h">Game 1 — 27 skrip, 158 fungsi berbeda, 224.863 panggilan</text>
+<text x="20" y="94" class="t">Fungsi (ID berbeda)</text>
+<rect x="190.0" y="78" width="200.8" height="22" fill="#2e9d5b"><title>Terverifikasi: 61</title></rect>
+<rect x="390.8" y="78" width="266.6" height="22" fill="#e0a526"><title>Dugaan / perkiraan: 81</title></rect>
+<rect x="657.3" y="78" width="52.7" height="22" fill="#8a94a6"><title>Tanpa efek di player: 16</title></rect>
+<text x="720" y="94" class="t">100.0%</text>
+<text x="20" y="126" class="t">Panggilan (bobot pemakaian)</text>
+<rect x="190.0" y="110" width="434.4" height="22" fill="#2e9d5b"><title>Terverifikasi: 187840</title></rect>
+<rect x="624.4" y="110" width="85.3" height="22" fill="#e0a526"><title>Dugaan / perkiraan: 36892</title></rect>
+<rect x="709.7" y="110" width="0.3" height="22" fill="#8a94a6"><title>Tanpa efek di player: 131</title></rect>
+<text x="720" y="126" class="t">100.0%</text>
+<text x="20" y="158" class="h">Edisi S — 263 skrip, 169 fungsi berbeda, 631.200 panggilan</text>
+<text x="20" y="188" class="t">Fungsi (ID berbeda)</text>
+<rect x="190.0" y="172" width="310.8" height="22" fill="#2a9d9f"><title>Diterjemahkan (edisi S): 101</title></rect>
+<rect x="500.8" y="172" width="209.2" height="22" fill="#d1495b"><title>Belum diterjemahkan: 68</title></rect>
+<text x="720" y="188" class="t">59.8%</text>
+<text x="20" y="220" class="t">Panggilan (bobot pemakaian)</text>
+<rect x="190.0" y="204" width="480.5" height="22" fill="#2a9d9f"><title>Diterjemahkan (edisi S): 583289</title></rect>
+<rect x="670.5" y="204" width="39.5" height="22" fill="#d1495b"><title>Belum diterjemahkan: 47911</title></rect>
+<text x="720" y="220" class="t">92.4%</text>
+<rect x="20" y="258" width="14" height="14" rx="3" fill="#2e9d5b"/><text x="40" y="270" class="t">Terverifikasi</text>
+<rect x="151" y="258" width="14" height="14" rx="3" fill="#e0a526"/><text x="171" y="270" class="t">Dugaan / perkiraan</text>
+<rect x="317" y="258" width="14" height="14" rx="3" fill="#2a9d9f"/><text x="337" y="270" class="t">Diterjemahkan (edisi S)</text>
+<rect x="518" y="258" width="14" height="14" rx="3" fill="#8a94a6"/><text x="538" y="270" class="t">Tanpa efek di player</text>
+<rect x="20" y="280" width="14" height="14" rx="3" fill="#d1495b"/><text x="40" y="292" class="t">Belum diterjemahkan</text>
+</svg>

@@ -1,0 +1,77 @@
+# Proyek aplikasi iPad (XcodeGen): `cd ios && xcodegen generate`, lalu buka CintaiAku.xcodeproj (atau bangun dengan scripts/build-ipad.sh).
+# Seluruh logika ada di paket CintaiAkuReader (produk CintaiAkuReaderPlayer); target ini hanya cangkang: peluncur, pemilih folder, Info.plist, ikon.
+name: CintaiAku
+options:
+  bundleIdPrefix: app.cintaiakureader
+  deploymentTarget: { iOS: "16.0" }
+  createIntermediateGroups: true
+packages:
+  CintaiAkuReader: { path: .. }
+targets:
+  CintaiAku:
+    type: application
+    platform: iOS
+    sources: [CintaiAku]
+    dependencies:
+      - package: CintaiAkuReader
+        product: CintaiAkuReaderPlayer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.cintaiakureader.cintaiaku.ipad
+        PRODUCT_NAME: CintaiAku
+        TARGETED_DEVICE_FAMILY: "2"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: NO
+        # Perangkat nyata: isi DEVELOPMENT_TEAM (Apple ID gratis cukup) atau pilih Team di Xcode ▸ Signing & Capabilities.
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: CintaiAku/Info.plist
+      properties:
+        CFBundleDisplayName: Cintai Aku dengan Serius
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UIApplicationSupportsIndirectInputEvents: true
+        UIFileSharingEnabled: true               # folder Dokumen aplikasi tampil di Files ▸ Di iPad Ini ▸ Cintai Aku dengan Serius
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+  # Cintai Aku dengan Serius S: aplikasi terpisah (bundle id, nama, ikon, folder data sendiri); memakai berkas Swift yang sama dengan Majikoi, dibedakan oleh `MAJIKOI_S`.
+  CintaiAkuS:
+    type: application
+    platform: iOS
+    sources:
+      - path: CintaiAku/CintaiAkuApp.swift
+      - path: CintaiAkuS/Assets.xcassets
+    dependencies:
+      - package: CintaiAkuReader
+        product: CintaiAkuReaderPlayer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.cintaiakureader.cintaiaku.ipad.s
+        PRODUCT_NAME: "Cintai Aku dengan Serius S"
+        TARGETED_DEVICE_FAMILY: "2"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.9"
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) MAJIKOI_S"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: CintaiAkuS/Info.plist
+      properties:
+        CFBundleDisplayName: "Cintai Aku dengan Serius S"
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UIApplicationSupportsIndirectInputEvents: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
